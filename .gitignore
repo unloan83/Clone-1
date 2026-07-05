@@ -24,6 +24,9 @@ coverage/
 __pycache__/
 *.py[cod]
 
+# Accidental nested repo copy.
+unloan-media/
+
 # Editor and operating-system metadata.
 .vscode/
 .idea/
